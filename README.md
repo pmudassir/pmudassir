@@ -7,7 +7,7 @@
 
 <br>
 
-I'm a lead software engineer at **BestDoc Technology**, where we build software that hospitals use to look after their patients' visits. I've spent 3+ years building full-stack applications, from the screen someone taps down to the database and the cluster underneath.
+I'm a lead software engineer at **BestDoc Technology**, where we build software that hospitals use to look after their patients' visits. I've spent 4+ years building full-stack applications, from the screen someone taps down to the database and the cluster underneath.
 
 **Learning now:** Rust and advanced system design.<br>
 **Happy to talk about:** full-stack architecture, open source, and good treks in the Western Ghats.<br>
